@@ -1,0 +1,1 @@
+import{n as e,t}from"./useBaseQuery-BU_LWDa0.js";function n(n,r){return t(e,n,r)}export{n as t};

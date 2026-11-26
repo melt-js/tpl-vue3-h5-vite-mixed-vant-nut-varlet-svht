@@ -1,0 +1,1 @@
+import{dt as e,st as t,xn as n}from"./vue-i18n-DEL9V1-P.js";function r(){let r=n(typeof navigator>`u`||navigator.onLine),i=()=>{r.value=navigator.onLine};return e(()=>{window.addEventListener(`online`,i),window.addEventListener(`offline`,i)}),t(()=>{window.removeEventListener(`online`,i),window.removeEventListener(`offline`,i)}),{isOnline:r}}export{r as t};
